@@ -1,3 +1,4 @@
 ﻿Name:alex
  age:19
  Делаю лабу хз
+New str
